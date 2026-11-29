@@ -957,6 +957,12 @@
       },
       "news": [
         {
+          "id": "47600285",
+          "title": "Zenless Zone Zero Version 3.4 Highlights Recap",
+          "time": "2026-11-29T11:00:02Z",
+          "kind": "Info"
+        },
+        {
           "id": "47599780",
           "title": "Dragonfire Mirage W-Engine Showcase",
           "time": "2026-11-29T10:00:04Z",
@@ -1021,12 +1027,6 @@
           "title": "Agent Record | Cecilia",
           "time": "2026-11-28T02:00:06Z",
           "kind": "Info"
-        },
-        {
-          "id": "47577198",
-          "title": "Agent Gameplay Details | Robin",
-          "time": "2026-11-27T04:30:10Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1083,5 +1083,5 @@
       ]
     }
   },
-  "updated": "2026-11-29T10:29:35Z"
+  "updated": "2026-11-29T19:18:47Z"
 }
