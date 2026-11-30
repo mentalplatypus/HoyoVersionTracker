@@ -957,6 +957,60 @@
       },
       "news": [
         {
+          "id": "47610417",
+          "title": "\"Lost in a Theatrical Dream\" Event Details",
+          "time": "2026-11-30T11:30:07Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47610256",
+          "title": "New Story: Season 3 Chapter 5 \"The Finality of the Day\"",
+          "time": "2026-11-30T11:10:05Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47610158",
+          "title": "Version 3.4 New Stock in the Store",
+          "time": "2026-11-30T11:00:04Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47609690",
+          "title": "For Display Only | Robin",
+          "time": "2026-11-30T10:00:01Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47607877",
+          "title": "\"Filmgoer Thank-You Gift\" Event Details",
+          "time": "2026-11-30T06:00:05Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47607228",
+          "title": "V3.4 Filmgoer Thank-You Gift & Festival Special",
+          "time": "2026-11-30T04:30:08Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47607045",
+          "title": "V3.4 Limited-Time Channels",
+          "time": "2026-11-30T04:10:06Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47606997",
+          "title": "Version 3.4 \"The Finality of the Day\" Pre-Download & Update Notice",
+          "time": "2026-11-30T04:05:05Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47606971",
+          "title": "Robin Character Demo - \"Intermission Flight\" | Zenless Zone Zero",
+          "time": "2026-11-30T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47600285",
           "title": "Zenless Zone Zero Version 3.4 Highlights Recap",
           "time": "2026-11-29T11:00:02Z",
@@ -972,60 +1026,6 @@
           "id": "47597511",
           "title": "Ridu Renovation Talk Vol. 16 | Return to Ridu",
           "time": "2026-11-29T05:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47597306",
-          "title": "The Final Battle Before Dawn | Resources Sharing",
-          "time": "2026-11-29T04:30:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47597058",
-          "title": "ZTALK | Behind the Design of Sunbringer",
-          "time": "2026-11-29T04:00:02Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47589520",
-          "title": "Iridescent Starsong W-Engine Showcase Video",
-          "time": "2026-11-28T10:00:00Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47586987",
-          "title": "New Eridan Vol. 08 | Cosmic Beat",
-          "time": "2026-11-28T04:15:08Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47586861",
-          "title": "Sunbringer EP - \"Triple Threat\" | Zenless Zone Zero",
-          "time": "2026-11-28T04:00:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47586428",
-          "title": "Agent Record | Hugie",
-          "time": "2026-11-28T03:05:01Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47586385",
-          "title": "(Catchy) Agent Record | Hugie",
-          "time": "2026-11-28T03:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47586020",
-          "title": "Agent Record | Cecilia",
-          "time": "2026-11-28T02:05:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47585996",
-          "title": "Agent Record | Cecilia",
-          "time": "2026-11-28T02:00:06Z",
           "kind": "Info"
         }
       ],
@@ -1083,5 +1083,5 @@
       ]
     }
   },
-  "updated": "2026-11-29T19:18:47Z"
+  "updated": "2026-11-30T11:41:52Z"
 }
