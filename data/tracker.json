@@ -303,6 +303,10 @@
         "7.2": {
           "time": "2026-10-23T12:00:00Z",
           "post": "47151000"
+        },
+        "7.3": {
+          "time": "2026-12-04T12:00:00Z",
+          "post": "47629506"
         }
       },
       "mentions": {
@@ -358,9 +362,16 @@
         "Luna VIII": "2026-06-16T04:00:03Z",
         "7.0": "2026-07-09T04:10:05Z",
         "7.1": "2026-09-07T04:00:05Z",
-        "7.2": "2026-10-21T04:00:04Z"
+        "7.2": "2026-10-21T04:00:04Z",
+        "7.3": "2026-12-02T04:00:02Z"
       },
       "news": [
+        {
+          "id": "47629506",
+          "title": "Genshin Impact Version 7.3 Special Program Preview",
+          "time": "2026-12-02T04:00:02Z",
+          "kind": "Info"
+        },
         {
           "id": "47597059",
           "title": "Participate in \"Starlight Voyage: Spontaneous Composition\" to Obtain Prismatic Crystals, the Token for the Colorful Surprise Box",
@@ -425,12 +436,6 @@
           "id": "47494924",
           "title": "Version 7.2 Event Wishes Notice - Phase II",
           "time": "2026-11-19T08:00:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47493297",
-          "title": "\"Genius Invokation TCG\" Heated Battle Mode: Sprinting Stratagems",
-          "time": "2026-11-19T04:00:04Z",
           "kind": "Info"
         }
       ],
@@ -721,6 +726,11 @@
       ],
       "codes": [
         {
+          "code": "7B4VU9SSYEVT",
+          "rewards": "",
+          "seen": "2026-12-02T16:13:01Z"
+        },
+        {
           "code": "AEONAHA",
           "rewards": "",
           "seen": "2026-11-11T07:48:41Z"
@@ -777,11 +787,6 @@
     },
     "zzz": {
       "versions": [
-        {
-          "label": "3.4",
-          "name": "The Finality of the Day",
-          "post": "47459953"
-        },
         {
           "label": "1.6",
           "name": "Among the Forgotten Ruins",
@@ -878,6 +883,13 @@
           "post": "46972907",
           "start": "2026-10-20T22:00:00Z",
           "end": "2026-12-01T22:00:00Z"
+        },
+        {
+          "label": "3.4",
+          "name": "The Finality of the Day",
+          "post": "47459953",
+          "start": "2026-12-01T22:00:00Z",
+          "end": "2027-01-12T22:00:00Z"
         }
       ],
       "livestreams": {
@@ -952,6 +964,60 @@
       },
       "news": [
         {
+          "id": "47633104",
+          "title": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
+          "time": "2026-12-02T09:22:01Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47630002",
+          "title": "Behind-the-Scenes | Sleepwalkerboo",
+          "time": "2026-12-02T04:45:02Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47629830",
+          "title": "Bangboo Manual | Sleepwalkerboo",
+          "time": "2026-12-02T04:30:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47629675",
+          "title": "Behind-the-Scenes | Pom-Pom",
+          "time": "2026-12-02T04:15:01Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47629507",
+          "title": "Bangboo Manual | Pom-Pom",
+          "time": "2026-12-02T04:00:03Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47629217",
+          "title": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Is Now Live!",
+          "time": "2026-12-02T03:30:02Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47628931",
+          "title": "The Finality of the Day | Version 3.4 Content Preview (Phase I)",
+          "time": "2026-12-02T03:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47628017",
+          "title": "Known Issues & Game Optimizations in Version 3.4 (Updating)",
+          "time": "2026-12-02T00:21:46Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47627486",
+          "title": "Version 3.4 \"The Finality of the Day\" Update Announcement",
+          "time": "2026-12-01T23:00:05Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47621105",
           "title": "Exclusive Report 丨 The Finality of the Day",
           "time": "2026-12-01T10:30:05Z",
@@ -968,66 +1034,12 @@
           "title": "Vivian, Ju Fufu Potential Activation Gameplay Details",
           "time": "2026-12-01T09:00:09Z",
           "kind": "Info"
-        },
-        {
-          "id": "47620104",
-          "title": "\"Potential Hypothesis: Thundering Feather\" Event Details",
-          "time": "2026-12-01T08:40:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47620030",
-          "title": "New Arrival in \"An Outstanding Partner\"",
-          "time": "2026-12-01T08:30:05Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47619957",
-          "title": "Version 3.4 New Eridu City Fund Details",
-          "time": "2026-12-01T08:20:04Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47619881",
-          "title": "\"All-New Program\" Event Details",
-          "time": "2026-12-01T08:10:03Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47619805",
-          "title": "\"Special Visitor\" Event Details",
-          "time": "2026-12-01T08:00:08Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47618883",
-          "title": "Ridu Renovation Talk Vol. 17 | New Gameplay & System Optimizations",
-          "time": "2026-12-01T06:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47617763",
-          "title": "ZZZ Dec 2026 Calendar Wallpaper",
-          "time": "2026-12-01T03:30:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47610417",
-          "title": "\"Lost in a Theatrical Dream\" Event Details",
-          "time": "2026-11-30T11:30:07Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47610256",
-          "title": "New Story: Season 3 Chapter 5 \"The Finality of the Day\"",
-          "time": "2026-11-30T11:10:05Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
         {
           "code": "3BRINGER1202",
-          "rewards": "",
+          "rewards": "Polychrome ×120",
           "seen": "2026-12-01T19:34:32Z"
         },
         {
@@ -1068,5 +1080,5 @@
       ]
     }
   },
-  "updated": "2026-12-01T19:34:32Z"
+  "updated": "2026-12-02T16:13:03Z"
 }
