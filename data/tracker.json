@@ -367,6 +367,12 @@
       },
       "news": [
         {
+          "id": "47643019",
+          "title": "Genshin Impact Version 7.3 Miliastra Wonderland Preview",
+          "time": "2026-12-03T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47629506",
           "title": "Genshin Impact Version 7.3 Special Program Preview",
           "time": "2026-12-02T04:00:02Z",
@@ -430,12 +436,6 @@
           "id": "47495002",
           "title": "\"Hour of Ruin\" Version 7.2 Events Overview - Phase II",
           "time": "2026-11-19T08:10:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47494924",
-          "title": "Version 7.2 Event Wishes Notice - Phase II",
-          "time": "2026-11-19T08:00:07Z",
           "kind": "Info"
         }
       ],
@@ -964,6 +964,30 @@
       },
       "news": [
         {
+          "id": "47646255",
+          "title": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part I)",
+          "time": "2026-12-03T10:30:07Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47646126",
+          "title": "The outfit, Sunbringer: Moonlit Promenade, is now available!",
+          "time": "2026-12-03T10:15:03Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47646007",
+          "title": "Robin's outfit, Cosmic Beat, is now available!",
+          "time": "2026-12-03T10:00:03Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47643179",
+          "title": "Happy Birthday, Yixuan | Sect-Wide Celebration",
+          "time": "2026-12-03T04:15:03Z",
+          "kind": "Info"
+        },
+        {
           "id": "47633104",
           "title": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
           "time": "2026-12-02T09:22:01Z",
@@ -1010,38 +1034,9 @@
           "title": "Known Issues & Game Optimizations in Version 3.4 (Updating)",
           "time": "2026-12-02T00:21:46Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47627486",
-          "title": "Version 3.4 \"The Finality of the Day\" Update Announcement",
-          "time": "2026-12-01T23:00:05Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47621105",
-          "title": "Exclusive Report 丨 The Finality of the Day",
-          "time": "2026-12-01T10:30:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47620815",
-          "title": "New Eridan Vol.08 I Moonlit Promenade",
-          "time": "2026-12-01T10:00:09Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47620291",
-          "title": "Vivian, Ju Fufu Potential Activation Gameplay Details",
-          "time": "2026-12-01T09:00:09Z",
-          "kind": "Info"
         }
       ],
       "codes": [
-        {
-          "code": "3BRINGER1202",
-          "rewards": "Polychrome ×120",
-          "seen": "2026-12-01T19:34:32Z"
-        },
         {
           "code": "HOLLOWRUN34",
           "rewards": "Polychrome ×20, Denny ×2,222",
@@ -1080,5 +1075,5 @@
       ]
     }
   },
-  "updated": "2026-12-02T16:13:03Z"
+  "updated": "2026-12-03T18:15:48Z"
 }
