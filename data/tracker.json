@@ -372,6 +372,18 @@
       },
       "news": [
         {
+          "id": "47682678",
+          "title": "Her Chains, Her Love — Anecdotes of Anastasya",
+          "time": "2026-12-05T10:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47677688",
+          "title": "Version 7.3 Craftsperson Guide: Editor and Miliastra Sandbox Feature Upgrades",
+          "time": "2026-12-05T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47665232",
           "title": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Is Coming Soon",
           "time": "2026-12-04T13:35:01Z",
@@ -429,18 +441,6 @@
           "id": "47577044",
           "title": "Genshin Impact Is Now on Threads!",
           "time": "2026-11-27T04:11:00Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47558483",
-          "title": "The \"Hour of Ruin\" wallpaper collection is now available!",
-          "time": "2026-11-25T04:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47558481",
-          "title": "\"Frames of Fierce Splendor\" Event: Photography Challenge",
-          "time": "2026-11-25T04:00:04Z",
           "kind": "Info"
         }
       ],
@@ -999,6 +999,12 @@
       },
       "news": [
         {
+          "id": "47677689",
+          "title": "Sunbringer Highlight - \"In the Name of Sunbringer\" | Zenless Zone Zero",
+          "time": "2026-12-05T04:00:07Z",
+          "kind": "Info"
+        },
+        {
           "id": "47655485",
           "title": "Zenless Zone Zero Version 3.4 Character Avatars",
           "time": "2026-12-04T04:30:04Z",
@@ -1063,12 +1069,6 @@
           "title": "Bangboo Manual | Pom-Pom",
           "time": "2026-12-02T04:00:03Z",
           "kind": "Info"
-        },
-        {
-          "id": "47629217",
-          "title": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Is Now Live!",
-          "time": "2026-12-02T03:30:02Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1115,5 +1115,5 @@
       ]
     }
   },
-  "updated": "2026-12-05T01:51:05Z"
+  "updated": "2026-12-05T10:47:47Z"
 }
