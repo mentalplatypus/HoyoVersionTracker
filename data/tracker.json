@@ -446,6 +446,12 @@
       ],
       "codes": [
         {
+          "code": "ANASTASYA",
+          "rewards": "Mora ×20,000, Hero's Wit ×2, Mystic Enhancement Ore ×2",
+          "seen": "2026-12-05T01:51:02Z",
+          "livestream": "7.3"
+        },
+        {
           "code": "BDDXLL2RKD9S",
           "rewards": "Primogem ×60, Adventurer's Experience ×5",
           "seen": "2026-12-04T19:09:51Z",
@@ -1109,5 +1115,5 @@
       ]
     }
   },
-  "updated": "2026-12-04T19:09:55Z"
+  "updated": "2026-12-05T01:51:05Z"
 }
