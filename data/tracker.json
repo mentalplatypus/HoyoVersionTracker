@@ -372,6 +372,12 @@
       },
       "news": [
         {
+          "id": "47683514",
+          "title": "\"Team Cryo Archon\" Offline Event is coming soon! ❄️",
+          "time": "2026-12-05T11:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47682678",
           "title": "Her Chains, Her Love — Anecdotes of Anastasya",
           "time": "2026-12-05T10:00:04Z",
@@ -435,12 +441,6 @@
           "id": "47597059",
           "title": "Participate in \"Starlight Voyage: Spontaneous Composition\" to Obtain Prismatic Crystals, the Token for the Colorful Surprise Box",
           "time": "2026-11-29T04:00:02Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47577044",
-          "title": "Genshin Impact Is Now on Threads!",
-          "time": "2026-11-27T04:11:00Z",
           "kind": "Info"
         }
       ],
@@ -1115,5 +1115,5 @@
       ]
     }
   },
-  "updated": "2026-12-05T10:47:47Z"
+  "updated": "2026-12-05T19:18:58Z"
 }
