@@ -372,6 +372,12 @@
       },
       "news": [
         {
+          "id": "47695382",
+          "title": "Character Skill Showcase — \"Frostcrown Revival\" Anastasya",
+          "time": "2026-12-06T04:00:09Z",
+          "kind": "Info"
+        },
+        {
           "id": "47683514",
           "title": "\"Team Cryo Archon\" Offline Event is coming soon! ❄️",
           "time": "2026-12-05T11:00:04Z",
@@ -435,12 +441,6 @@
           "id": "47629506",
           "title": "Genshin Impact Version 7.3 Special Program Preview",
           "time": "2026-12-02T04:00:02Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47597059",
-          "title": "Participate in \"Starlight Voyage: Spontaneous Composition\" to Obtain Prismatic Crystals, the Token for the Colorful Surprise Box",
-          "time": "2026-11-29T04:00:02Z",
           "kind": "Info"
         }
       ],
@@ -999,6 +999,12 @@
       },
       "news": [
         {
+          "id": "47695381",
+          "title": "Fairy's Exclusive Intelligence | The One Who Brings the Sun",
+          "time": "2026-12-06T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47677689",
           "title": "Sunbringer Highlight - \"In the Name of Sunbringer\" | Zenless Zone Zero",
           "time": "2026-12-05T04:00:07Z",
@@ -1063,12 +1069,6 @@
           "title": "Behind-the-Scenes | Pom-Pom",
           "time": "2026-12-02T04:15:01Z",
           "kind": "Info"
-        },
-        {
-          "id": "47629507",
-          "title": "Bangboo Manual | Pom-Pom",
-          "time": "2026-12-02T04:00:03Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1115,5 +1115,5 @@
       ]
     }
   },
-  "updated": "2026-12-05T19:18:58Z"
+  "updated": "2026-12-06T10:27:42Z"
 }
