@@ -458,24 +458,6 @@
           "livestream": "7.3"
         },
         {
-          "code": "CRYOARCHONAFS",
-          "rewards": "Primogem ×100, Hero's Wit ×5",
-          "seen": "2026-12-04T19:09:51Z",
-          "livestream": "7.3"
-        },
-        {
-          "code": "THEHEADMAID",
-          "rewards": "Primogem ×100, Mora ×50,000",
-          "seen": "2026-12-04T19:09:51Z",
-          "livestream": "7.3"
-        },
-        {
-          "code": "THEWORLDSHELOVES",
-          "rewards": "Primogem ×100, Mystic Enhancement Ore ×10",
-          "seen": "2026-12-04T19:09:51Z",
-          "livestream": "7.3"
-        },
-        {
           "code": "AZHGG7H2ZQZS",
           "rewards": "Mora ×10,000, Adventurer's Experience ×10, Fine Enhancement Ore ×5, Stir-Fried Fish Noodles ×5, Jueyun Chili Chicken ×5",
           "seen": "2026-11-26T00:25:18Z"
@@ -1125,5 +1107,5 @@
       ]
     }
   },
-  "updated": "2026-12-07T11:38:58Z"
+  "updated": "2026-12-08T02:07:38Z"
 }
