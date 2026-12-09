@@ -372,6 +372,12 @@
       },
       "news": [
         {
+          "id": "47733884",
+          "title": "Character Teaser - \"Danica: Sea of Ice and Steel\" | Genshin Impact",
+          "time": "2026-12-09T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47725768",
           "title": "Version 7.3 \"The World She Loves\" New Artifact Overview",
           "time": "2026-12-08T10:00:03Z",
@@ -435,12 +441,6 @@
           "id": "47710156",
           "title": "Version 7.3 - Event Ode Legendary Cosmetics",
           "time": "2026-12-07T04:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47709315",
-          "title": "Genshin Impact's Official Amazon Store Launches a Variety of New Merch for December!",
-          "time": "2026-12-07T02:00:05Z",
           "kind": "Info"
         }
       ],
@@ -1107,5 +1107,5 @@
       ]
     }
   },
-  "updated": "2026-12-08T13:19:00Z"
+  "updated": "2026-12-09T12:51:12Z"
 }
