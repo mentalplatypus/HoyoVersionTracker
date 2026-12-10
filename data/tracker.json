@@ -991,6 +991,12 @@
       },
       "news": [
         {
+          "id": "47746749",
+          "title": "Wallpaper Sharing | Sunbringer Themed Wallpapers",
+          "time": "2026-12-10T10:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47722952",
           "title": "Decisive Battle | Unextinguished Flames of the Sun",
           "time": "2026-12-08T04:00:05Z",
@@ -1055,12 +1061,6 @@
           "title": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
           "time": "2026-12-02T09:22:01Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47630002",
-          "title": "Behind-the-Scenes | Sleepwalkerboo",
-          "time": "2026-12-02T04:45:02Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1107,5 +1107,5 @@
       ]
     }
   },
-  "updated": "2026-12-10T04:12:47Z"
+  "updated": "2026-12-10T19:46:40Z"
 }
