@@ -372,6 +372,12 @@
       },
       "news": [
         {
+          "id": "47743976",
+          "title": "Character Teaser - \"Anastasya: A Night of Peaceful Slumber\" | Genshin Impact",
+          "time": "2026-12-10T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47733884",
           "title": "Character Teaser - \"Danica: Sea of Ice and Steel\" | Genshin Impact",
           "time": "2026-12-09T04:00:06Z",
@@ -435,12 +441,6 @@
           "id": "47710161",
           "title": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
           "time": "2026-12-07T04:00:09Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47710156",
-          "title": "Version 7.3 - Event Ode Legendary Cosmetics",
-          "time": "2026-12-07T04:00:04Z",
           "kind": "Info"
         }
       ],
@@ -679,6 +679,12 @@
       },
       "news": [
         {
+          "id": "47743977",
+          "title": "Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time",
+          "time": "2026-12-10T04:00:06Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47713469",
           "title": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program",
           "time": "2026-12-07T10:00:03Z",
@@ -742,12 +748,6 @@
           "id": "47464625",
           "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.7 Strategy Guides Contest Event Is In Full Swing!",
           "time": "2026-11-16T12:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47436372",
-          "title": "Welcome to Arcadia | Invitation from the Starfroster",
-          "time": "2026-11-14T04:00:07Z",
           "kind": "Info"
         }
       ],
@@ -1107,5 +1107,5 @@
       ]
     }
   },
-  "updated": "2026-12-09T12:51:12Z"
+  "updated": "2026-12-10T04:12:47Z"
 }
