@@ -372,6 +372,30 @@
       },
       "news": [
         {
+          "id": "47757008",
+          "title": "Fate can be divined, and fortune draws near.",
+          "time": "2026-12-11T10:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47757006",
+          "title": "\"Genshin Impact Miliastra Wonderland\" Contest Season Overview",
+          "time": "2026-12-11T10:00:02Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47756018",
+          "title": "\"Team Cryo Archon\" In-Game Photo Taking Event 📸",
+          "time": "2026-12-11T08:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47754103",
+          "title": "What Could Possibly Fluster the Ever-Composed Head Maid Danica...?",
+          "time": "2026-12-11T04:10:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47743976",
           "title": "Character Teaser - \"Anastasya: A Night of Peaceful Slumber\" | Genshin Impact",
           "time": "2026-12-10T04:00:05Z",
@@ -418,33 +442,14 @@
           "title": "The Version 7.3 Event Calendar exclusive wallpaper is now available!",
           "time": "2026-12-08T04:10:06Z",
           "kind": "Info"
-        },
-        {
-          "id": "47722989",
-          "title": "Version 7.3 \"The World She Loves\" New Weapon Overview",
-          "time": "2026-12-08T04:05:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47722951",
-          "title": "Version 7.3 - Miliastra Shop Elite Cosmetics",
-          "time": "2026-12-08T04:00:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47711261",
-          "title": "Version 7.3 - Chronicles/Epic of the Realms Elite Cosmetics",
-          "time": "2026-12-07T06:00:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47710161",
-          "title": "Character Skill Showcase — \"Winter Palace's Attendant Shadow\" Danica",
-          "time": "2026-12-07T04:00:09Z",
-          "kind": "Info"
         }
       ],
       "codes": [
+        {
+          "code": "GS73XIABBB",
+          "rewards": "Mora ×30,000, Hero's Wit ×3, Mystic Enhancement Ore ×5",
+          "seen": "2026-12-11T10:18:43Z"
+        },
         {
           "code": "ANASTASYA",
           "rewards": "Mora ×20,000, Hero's Wit ×2, Mystic Enhancement Ore ×2",
@@ -679,6 +684,12 @@
       },
       "news": [
         {
+          "id": "47753871",
+          "title": "The Astral Express crew welcomes aboard Tifa!",
+          "time": "2026-12-11T03:40:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47743977",
           "title": "Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time",
           "time": "2026-12-10T04:00:06Z",
@@ -742,12 +753,6 @@
           "id": "47507004",
           "title": "Log in to claim a limited 5-star character",
           "time": "2026-11-20T11:15:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47464625",
-          "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.7 Strategy Guides Contest Event Is In Full Swing!",
-          "time": "2026-11-16T12:00:05Z",
           "kind": "Info"
         }
       ],
@@ -991,6 +996,12 @@
       },
       "news": [
         {
+          "id": "47754000",
+          "title": "\"Advanced Bounty: Area Patrol\" Event Details",
+          "time": "2026-12-11T04:00:05Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47746749",
           "title": "Wallpaper Sharing | Sunbringer Themed Wallpapers",
           "time": "2026-12-10T10:00:05Z",
@@ -1055,12 +1066,6 @@
           "title": "Happy Birthday, Yixuan | Sect-Wide Celebration",
           "time": "2026-12-03T04:15:03Z",
           "kind": "Info"
-        },
-        {
-          "id": "47633104",
-          "title": "Notice & Resolution Regarding Issues with Purchasing Sunbringer's Moonlit Promenade Outfit",
-          "time": "2026-12-02T09:22:01Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
@@ -1107,5 +1112,5 @@
       ]
     }
   },
-  "updated": "2026-12-10T19:46:40Z"
+  "updated": "2026-12-11T10:18:46Z"
 }
