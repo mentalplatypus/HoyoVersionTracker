@@ -684,79 +684,109 @@
       },
       "news": [
         {
-          "id": "47753871",
-          "title": "The Astral Express crew welcomes aboard Tifa!",
-          "time": "2026-12-11T03:40:04Z",
+          "id": "47766117",
+          "title": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
+          "time": "2026-12-12T04:00:06Z",
           "kind": "Info"
         },
         {
-          "id": "47743977",
-          "title": "Realm of the Strange Event: Cavern Relic Drop Rate Doubled For a Limited Time",
-          "time": "2026-12-10T04:00:06Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47713469",
-          "title": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Special Program",
-          "time": "2026-12-07T10:00:03Z",
+          "id": "47759282",
+          "title": "\"Reward Event\" Let's Chat About Terra Innominata! New World Discussion Event",
+          "time": "2026-12-11T13:15:07Z",
           "kind": "Info"
         },
         {
-          "id": "47710157",
-          "title": "Terra Innominata | At the end of all things, the stars give their answer.",
-          "time": "2026-12-07T04:00:06Z",
+          "id": "47759133",
+          "title": "Innominate Negative | Firefly",
+          "time": "2026-12-11T13:05:07Z",
           "kind": "Info"
         },
         {
-          "id": "47654715",
-          "title": "About Certain In-Game Error Fixes",
-          "time": "2026-12-04T03:31:32Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47618004",
-          "title": "Version 4.7 Event Warp: Phase II",
-          "time": "2026-12-01T04:00:05Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47597060",
-          "title": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (II)",
-          "time": "2026-11-29T04:00:05Z",
+          "id": "47759078",
+          "title": "Innominate Negative | Kafka",
+          "time": "2026-12-11T13:00:06Z",
           "kind": "Info"
         },
         {
-          "id": "47576352",
-          "title": "New Honkai: Star Rail Merchandise Available on Amazon!",
-          "time": "2026-11-27T02:00:05Z",
+          "id": "47759010",
+          "title": "Innominate Negative | Xuan Quan",
+          "time": "2026-12-11T12:55:06Z",
           "kind": "Info"
         },
         {
-          "id": "47559323",
-          "title": "V4.7 Discord Quest Is Ending Soon!",
-          "time": "2026-11-25T06:00:08Z",
+          "id": "47758947",
+          "title": "Innominate Negative | Obsidian",
+          "time": "2026-12-11T12:50:06Z",
           "kind": "Info"
         },
         {
-          "id": "47558482",
-          "title": "Pom-Pom Gallery | Now, Lay Laughter to All Stars (I)",
-          "time": "2026-11-25T04:00:04Z",
+          "id": "47758881",
+          "title": "Innominate Negative | Berta III",
+          "time": "2026-12-11T12:45:07Z",
           "kind": "Info"
         },
         {
-          "id": "47526861",
-          "title": "Planar Fissure Event: Planar Ornaments Drop Rate Doubled for a Limited Time",
-          "time": "2026-11-22T04:00:04Z",
-          "kind": "Notice"
+          "id": "47758810",
+          "title": "Innominate Negative | Hearthlorn",
+          "time": "2026-12-11T12:40:06Z",
+          "kind": "Info"
         },
         {
-          "id": "47507004",
-          "title": "Log in to claim a limited 5-star character",
-          "time": "2026-11-20T11:15:03Z",
+          "id": "47758731",
+          "title": "Innominate Negative | Terminus",
+          "time": "2026-12-11T12:35:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47758570",
+          "title": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page Is Now Live",
+          "time": "2026-12-11T12:25:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47758481",
+          "title": "A Brief on the Version 4.8 Special Program",
+          "time": "2026-12-11T12:20:08Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47758283",
+          "title": "Version 4.8 Trailer: \"Traveler from the Film Reel\" | Honkai: Star Rail",
+          "time": "2026-12-11T12:10:07Z",
           "kind": "Info"
         }
       ],
       "codes": [
+        {
+          "code": "2026HYFXOXO",
+          "rewards": "60 stellar jade",
+          "seen": "2026-12-12T04:15:27Z",
+          "livestream": "4.8"
+        },
+        {
+          "code": "4A5DU8BBHXT3",
+          "rewards": "",
+          "seen": "2026-12-12T04:15:27Z",
+          "livestream": "4.8"
+        },
+        {
+          "code": "7SLDDQTSZESF",
+          "rewards": "",
+          "seen": "2026-12-12T04:15:27Z",
+          "livestream": "4.8"
+        },
+        {
+          "code": "HT4DV8SBYFTB",
+          "rewards": "",
+          "seen": "2026-12-12T04:15:27Z",
+          "livestream": "4.8"
+        },
+        {
+          "code": "REDVELVETFR1",
+          "rewards": "60 stellar jade",
+          "seen": "2026-12-12T04:15:27Z",
+          "livestream": "4.8"
+        },
         {
           "code": "7B4VU9SSYEVT",
           "rewards": "",
@@ -1112,5 +1142,5 @@
       ]
     }
   },
-  "updated": "2026-12-11T10:18:46Z"
+  "updated": "2026-12-12T04:15:28Z"
 }
