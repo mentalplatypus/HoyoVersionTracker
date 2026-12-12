@@ -684,6 +684,18 @@
       },
       "news": [
         {
+          "id": "47767188",
+          "title": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
+          "time": "2026-12-12T06:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47766653",
+          "title": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
+          "time": "2026-12-12T05:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47766117",
           "title": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
           "time": "2026-12-12T04:00:06Z",
@@ -741,18 +753,6 @@
           "id": "47758570",
           "title": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page Is Now Live",
           "time": "2026-12-11T12:25:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47758481",
-          "title": "A Brief on the Version 4.8 Special Program",
-          "time": "2026-12-11T12:20:08Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47758283",
-          "title": "Version 4.8 Trailer: \"Traveler from the Film Reel\" | Honkai: Star Rail",
-          "time": "2026-12-11T12:10:07Z",
           "kind": "Info"
         }
       ],
@@ -1142,5 +1142,5 @@
       ]
     }
   },
-  "updated": "2026-12-12T04:15:28Z"
+  "updated": "2026-12-12T19:49:31Z"
 }
