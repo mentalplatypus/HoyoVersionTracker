@@ -3,11 +3,6 @@
     "genshin": {
       "versions": [
         {
-          "label": "7.3",
-          "name": "The World She Loves",
-          "post": "47663783"
-        },
-        {
           "label": "1.4",
           "start": "2021-03-16T22:00:00Z",
           "post": "244378",
@@ -270,6 +265,12 @@
           "name": "Hour of Ruin",
           "post": "47176546",
           "start": "2026-11-03T22:00:00Z"
+        },
+        {
+          "label": "7.3",
+          "name": "The World She Loves",
+          "post": "47663783",
+          "start": "2026-12-15T22:00:00Z"
         }
       ],
       "livestreams": {
@@ -372,6 +373,48 @@
       },
       "news": [
         {
+          "id": "47788213",
+          "title": "\"The World She Loves\" Version 7.3 Events Preview - Phase I",
+          "time": "2026-12-14T04:10:07Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47788145",
+          "title": "Version 7.3 Event Wishes Notice - Phase I",
+          "time": "2026-12-14T04:00:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47788140",
+          "title": "Character Trailer - \"Anastasya: Dawnbreak\" | Genshin Impact",
+          "time": "2026-12-14T04:00:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47788141",
+          "title": "\"Palace Maid's Discipline\" World Quest Overview",
+          "time": "2026-12-14T04:00:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47788142",
+          "title": "Complete the Archon Quest \"The World She Loves\" within the specified duration to obtain additional Primogems, Character Ascension Materials, and other rewards",
+          "time": "2026-12-14T04:00:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47788143",
+          "title": "\"Genius Invokation TCG\" The Forge Realm's Temper: Game of Wits",
+          "time": "2026-12-14T04:00:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47787792",
+          "title": "Version 7.3 Update Maintenance Preview",
+          "time": "2026-12-14T03:10:06Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47757008",
           "title": "Fate can be divined, and fortune draws near.",
           "time": "2026-12-11T10:00:04Z",
@@ -399,48 +442,6 @@
           "id": "47743976",
           "title": "Character Teaser - \"Anastasya: A Night of Peaceful Slumber\" | Genshin Impact",
           "time": "2026-12-10T04:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47733884",
-          "title": "Character Teaser - \"Danica: Sea of Ice and Steel\" | Genshin Impact",
-          "time": "2026-12-09T04:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47725768",
-          "title": "Version 7.3 \"The World She Loves\" New Artifact Overview",
-          "time": "2026-12-08T10:00:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47724744",
-          "title": "Version 7.3 - \"Raiment Collection\" Event Elite Cosmetics",
-          "time": "2026-12-08T08:00:02Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47724315",
-          "title": "Version 7.3 - Standard Ode Elite Cosmetics",
-          "time": "2026-12-08T07:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47723873",
-          "title": "Version 7.3 - Event Ode Elite Cosmetics",
-          "time": "2026-12-08T06:00:02Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47723439",
-          "title": "Version 7.3 - Miliastra Shop Exceptional Cosmetics",
-          "time": "2026-12-08T05:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47723023",
-          "title": "The Version 7.3 Event Calendar exclusive wallpaper is now available!",
-          "time": "2026-12-08T04:10:06Z",
           "kind": "Info"
         }
       ],
@@ -684,6 +685,12 @@
       },
       "news": [
         {
+          "id": "47788144",
+          "title": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
+          "time": "2026-12-14T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47767188",
           "title": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
           "time": "2026-12-12T06:00:04Z",
@@ -747,12 +754,6 @@
           "id": "47758731",
           "title": "Innominate Negative | Terminus",
           "time": "2026-12-11T12:35:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47758570",
-          "title": "Version 4.8 \"Traveler from the Film Reel\" Highlights Page Is Now Live",
-          "time": "2026-12-11T12:25:06Z",
           "kind": "Info"
         }
       ],
@@ -1008,6 +1009,12 @@
       },
       "news": [
         {
+          "id": "47788146",
+          "title": "\"Unbelievable Heart!\" Event Details",
+          "time": "2026-12-14T04:00:06Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47754000",
           "title": "\"Advanced Bounty: Area Patrol\" Event Details",
           "time": "2026-12-11T04:00:05Z",
@@ -1072,12 +1079,6 @@
           "title": "Robin's outfit, Cosmic Beat, is now available!",
           "time": "2026-12-03T10:00:03Z",
           "kind": "Info"
-        },
-        {
-          "id": "47643179",
-          "title": "Happy Birthday, Yixuan | Sect-Wide Celebration",
-          "time": "2026-12-03T04:15:03Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1124,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2026-12-14T01:00:07Z"
+  "updated": "2026-12-14T15:43:16Z"
 }
