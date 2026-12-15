@@ -373,6 +373,48 @@
       },
       "news": [
         {
+          "id": "47801345",
+          "title": "The \"Miliastra Wonderland Creator Contest: Moments to Treasure\" Event Will Begin on December 16!",
+          "time": "2026-12-15T10:00:03Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47800870",
+          "title": "\"Contest Season\" Season Opening Announcement",
+          "time": "2026-12-15T09:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47800507",
+          "title": "Participate in \"Raiment Collection: Valor Unbound\" to Obtain the \"Frostline Carver\" Manekin Cosmetics Set of Your Choice",
+          "time": "2026-12-15T08:00:07Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47800254",
+          "title": "\"Wonderland Treasures: Cloudglow in the Drifting Mist\" – Manekin Cosmetics Now Available",
+          "time": "2026-12-15T07:30:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47800063",
+          "title": "\"Wonderland Treasures: A Game of Formation and Finesse\" – New Manekin Cosmetics Now Available",
+          "time": "2026-12-15T07:00:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47798916",
+          "title": "Character Trailer - \"Danica: Whirling Anchorblade\" | Genshin Impact",
+          "time": "2026-12-15T04:00:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47798915",
+          "title": "Miliastra Bulletin | Encounter Echoes: Catalog Wish Now Available!",
+          "time": "2026-12-15T04:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47788213",
           "title": "\"The World She Loves\" Version 7.3 Events Preview - Phase I",
           "time": "2026-12-14T04:10:07Z",
@@ -400,48 +442,6 @@
           "id": "47788142",
           "title": "Complete the Archon Quest \"The World She Loves\" within the specified duration to obtain additional Primogems, Character Ascension Materials, and other rewards",
           "time": "2026-12-14T04:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47788143",
-          "title": "\"Genius Invokation TCG\" The Forge Realm's Temper: Game of Wits",
-          "time": "2026-12-14T04:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47787792",
-          "title": "Version 7.3 Update Maintenance Preview",
-          "time": "2026-12-14T03:10:06Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47757008",
-          "title": "Fate can be divined, and fortune draws near.",
-          "time": "2026-12-11T10:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47757006",
-          "title": "\"Genshin Impact Miliastra Wonderland\" Contest Season Overview",
-          "time": "2026-12-11T10:00:02Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47756018",
-          "title": "\"Team Cryo Archon\" In-Game Photo Taking Event 📸",
-          "time": "2026-12-11T08:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47754103",
-          "title": "What Could Possibly Fluster the Ever-Composed Head Maid Danica...?",
-          "time": "2026-12-11T04:10:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47743976",
-          "title": "Character Teaser - \"Anastasya: A Night of Peaceful Slumber\" | Genshin Impact",
-          "time": "2026-12-10T04:00:05Z",
           "kind": "Info"
         }
       ],
@@ -685,6 +685,12 @@
       },
       "news": [
         {
+          "id": "47798917",
+          "title": "\"They'll find me, and this... behind me.\"",
+          "time": "2026-12-15T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47788144",
           "title": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
           "time": "2026-12-14T04:00:06Z",
@@ -748,12 +754,6 @@
           "id": "47758810",
           "title": "Innominate Negative | Hearthlorn",
           "time": "2026-12-11T12:40:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47758731",
-          "title": "Innominate Negative | Terminus",
-          "time": "2026-12-11T12:35:05Z",
           "kind": "Info"
         }
       ],
@@ -1125,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2026-12-14T15:43:16Z"
+  "updated": "2026-12-15T12:43:28Z"
 }
