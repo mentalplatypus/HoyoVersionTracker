@@ -373,6 +373,18 @@
       },
       "news": [
         {
+          "id": "47821413",
+          "title": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
+          "time": "2026-12-16T10:00:02Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47820217",
+          "title": "V7.3 Known Issues & Update",
+          "time": "2026-12-16T09:05:03Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47811503",
           "title": "For a New World Never Forsaken by Gods",
           "time": "2026-12-16T04:05:06Z",
@@ -398,7 +410,7 @@
         },
         {
           "id": "47801345",
-          "title": "The \"Miliastra Wonderland Creator Contest: Moments to Treasure\" Event Will Begin on December 16!",
+          "title": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Will Begin on December 16!",
           "time": "2026-12-15T10:00:03Z",
           "kind": "Info"
         },
@@ -430,18 +442,6 @@
           "id": "47798916",
           "title": "Character Trailer - \"Danica: Whirling Anchorblade\" | Genshin Impact",
           "time": "2026-12-15T04:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47798915",
-          "title": "Miliastra Bulletin | Encounter Echoes: Catalog Wish Now Available!",
-          "time": "2026-12-15T04:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47788213",
-          "title": "\"The World She Loves\" Version 7.3 Events Preview - Phase I",
-          "time": "2026-12-14T04:10:07Z",
           "kind": "Info"
         }
       ],
@@ -1120,5 +1120,5 @@
       ]
     }
   },
-  "updated": "2026-12-16T06:36:15Z"
+  "updated": "2026-12-16T17:59:34Z"
 }
