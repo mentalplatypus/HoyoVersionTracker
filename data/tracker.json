@@ -680,6 +680,18 @@
       },
       "news": [
         {
+          "id": "47838673",
+          "title": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
+          "time": "2026-12-17T04:00:03Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47838044",
+          "title": "Character Preview | Astra Yao",
+          "time": "2026-12-17T03:00:11Z",
+          "kind": "Info"
+        },
+        {
           "id": "47811354",
           "title": "Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
           "time": "2026-12-16T04:00:06Z",
@@ -737,18 +749,6 @@
           "id": "47759078",
           "title": "Innominate Negative | Kafka",
           "time": "2026-12-11T13:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47759010",
-          "title": "Innominate Negative | Xuan Quan",
-          "time": "2026-12-11T12:55:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47758947",
-          "title": "Innominate Negative | Obsidian",
-          "time": "2026-12-11T12:50:06Z",
           "kind": "Info"
         }
       ],
@@ -1120,5 +1120,5 @@
       ]
     }
   },
-  "updated": "2026-12-17T00:10:07Z"
+  "updated": "2026-12-17T05:57:57Z"
 }
