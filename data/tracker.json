@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47832778",
+          "title": "Genshin Impact Version 7.3 Discord Quest",
+          "time": "2026-12-16T19:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47821413",
           "title": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
           "time": "2026-12-16T10:00:02Z",
@@ -436,12 +442,6 @@
           "id": "47800063",
           "title": "\"Wonderland Treasures: A Game of Formation and Finesse\" – New Manekin Cosmetics Now Available",
           "time": "2026-12-15T07:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47798916",
-          "title": "Character Trailer - \"Danica: Whirling Anchorblade\" | Genshin Impact",
-          "time": "2026-12-15T04:00:05Z",
           "kind": "Info"
         }
       ],
@@ -1120,5 +1120,5 @@
       ]
     }
   },
-  "updated": "2026-12-16T17:59:34Z"
+  "updated": "2026-12-17T00:10:07Z"
 }
