@@ -754,18 +754,6 @@
       ],
       "codes": [
         {
-          "code": "2026HYFXOXO",
-          "rewards": "60 stellar jade",
-          "seen": "2026-12-12T04:15:27Z",
-          "livestream": "4.8"
-        },
-        {
-          "code": "REDVELVETFR1",
-          "rewards": "60 stellar jade",
-          "seen": "2026-12-12T04:15:27Z",
-          "livestream": "4.8"
-        },
-        {
           "code": "7B4VU9SSYEVT",
           "rewards": "50 stellar jade and 10k credits",
           "seen": "2026-12-02T16:13:01Z"
@@ -1120,5 +1108,5 @@
       ]
     }
   },
-  "updated": "2026-12-17T13:13:55Z"
+  "updated": "2026-12-17T18:29:10Z"
 }
