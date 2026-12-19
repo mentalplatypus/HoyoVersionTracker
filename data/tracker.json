@@ -680,6 +680,24 @@
       },
       "news": [
         {
+          "id": "47868266",
+          "title": "Version 4.8 \"Nameless Honor\" Update",
+          "time": "2026-12-19T05:00:07Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47867689",
+          "title": "Planarcadia \"Beauty\" Accumulation (99/100)",
+          "time": "2026-12-19T04:00:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47867192",
+          "title": "\"Traveler from the Film Reel\" Version 4.8 Preview",
+          "time": "2026-12-19T03:00:07Z",
+          "kind": "Info"
+        },
+        {
           "id": "47838673",
           "title": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
           "time": "2026-12-17T04:00:03Z",
@@ -731,24 +749,6 @@
           "id": "47766117",
           "title": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
           "time": "2026-12-12T04:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47759282",
-          "title": "\"Reward Event\" Let's Chat About Terra Innominata! New World Discussion Event",
-          "time": "2026-12-11T13:15:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47759133",
-          "title": "Innominate Negative | Firefly",
-          "time": "2026-12-11T13:05:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47759078",
-          "title": "Innominate Negative | Kafka",
-          "time": "2026-12-11T13:00:06Z",
           "kind": "Info"
         }
       ],
@@ -992,6 +992,12 @@
       },
       "news": [
         {
+          "id": "47867688",
+          "title": "Astra Yao EP - \"The Heartbeat\" | Zenless Zone Zero",
+          "time": "2026-12-19T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47788146",
           "title": "\"Unbelievable Heart!\" Event Details",
           "time": "2026-12-14T04:00:06Z",
@@ -1056,12 +1062,6 @@
           "title": "The outfit, Sunbringer: Moonlit Promenade, is now available!",
           "time": "2026-12-03T10:15:03Z",
           "kind": "Info"
-        },
-        {
-          "id": "47646007",
-          "title": "Robin's outfit, Cosmic Beat, is now available!",
-          "time": "2026-12-03T10:00:03Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1108,5 +1108,5 @@
       ]
     }
   },
-  "updated": "2026-12-17T18:29:10Z"
+  "updated": "2026-12-19T06:18:18Z"
 }
