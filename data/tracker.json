@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47882741",
+          "title": "\"Winter Nears Its End\" Web Event-Exclusive Wallpapers Now Available",
+          "time": "2026-12-20T07:00:03Z",
+          "kind": "Info"
+        },
+        {
           "id": "47881218",
           "title": "\"This love... all along, it was mine.\" | The Tsaritsa's Recollection",
           "time": "2026-12-20T04:00:04Z",
@@ -436,12 +442,6 @@
           "id": "47800507",
           "title": "Participate in \"Raiment Collection: Valor Unbound\" to Obtain the \"Frostline Carver\" Manekin Cosmetics Set of Your Choice",
           "time": "2026-12-15T08:00:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47800254",
-          "title": "\"Wonderland Treasures: Cloudglow in the Drifting Mist\" – Manekin Cosmetics Now Available",
-          "time": "2026-12-15T07:30:06Z",
           "kind": "Info"
         }
       ],
@@ -1108,5 +1108,5 @@
       ]
     }
   },
-  "updated": "2026-12-20T06:26:24Z"
+  "updated": "2026-12-20T13:26:13Z"
 }
