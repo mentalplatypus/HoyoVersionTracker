@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47881218",
+          "title": "\"This love... all along, it was mine.\" | The Tsaritsa's Recollection",
+          "time": "2026-12-20T04:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47832778",
           "title": "Genshin Impact Version 7.3 Discord Quest",
           "time": "2026-12-16T19:00:04Z",
@@ -436,12 +442,6 @@
           "id": "47800254",
           "title": "\"Wonderland Treasures: Cloudglow in the Drifting Mist\" – Manekin Cosmetics Now Available",
           "time": "2026-12-15T07:30:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47800063",
-          "title": "\"Wonderland Treasures: A Game of Formation and Finesse\" – New Manekin Cosmetics Now Available",
-          "time": "2026-12-15T07:00:05Z",
           "kind": "Info"
         }
       ],
@@ -680,6 +680,12 @@
       },
       "news": [
         {
+          "id": "47881217",
+          "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+          "time": "2026-12-20T04:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47868266",
           "title": "Version 4.8 \"Nameless Honor\" Update",
           "time": "2026-12-19T05:00:07Z",
@@ -743,12 +749,6 @@
           "id": "47766653",
           "title": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
           "time": "2026-12-12T05:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47766117",
-          "title": "\"Innominate Cosmic Fantasy\" | Firefly • Afterflare",
-          "time": "2026-12-12T04:00:06Z",
           "kind": "Info"
         }
       ],
@@ -1108,5 +1108,5 @@
       ]
     }
   },
-  "updated": "2026-12-19T06:18:18Z"
+  "updated": "2026-12-20T06:26:24Z"
 }
