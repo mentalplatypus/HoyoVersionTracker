@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47893012",
+          "title": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
+          "time": "2026-12-21T04:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47882741",
           "title": "\"Winter Nears Its End\" Web Event-Exclusive Wallpapers Now Available",
           "time": "2026-12-20T07:00:03Z",
@@ -437,12 +443,6 @@
           "title": "\"Contest Season\" Season Opening Announcement",
           "time": "2026-12-15T09:00:04Z",
           "kind": "Info"
-        },
-        {
-          "id": "47800507",
-          "title": "Participate in \"Raiment Collection: Valor Unbound\" to Obtain the \"Frostline Carver\" Manekin Cosmetics Set of Your Choice",
-          "time": "2026-12-15T08:00:07Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -487,11 +487,6 @@
     },
     "hsr": {
       "versions": [
-        {
-          "label": "4.8",
-          "name": "Traveler from the Film Reel",
-          "post": "47713469"
-        },
         {
           "label": "1.3",
           "start": "2023-08-29T22:00:00Z",
@@ -570,6 +565,12 @@
           "post": "47210911",
           "start": "2026-11-10T22:00:00Z",
           "end": "2026-12-22T22:00:00Z"
+        },
+        {
+          "label": "4.8",
+          "name": "Traveler from the Film Reel",
+          "post": "47713469",
+          "start": "2026-12-22T22:00:00Z"
         }
       ],
       "livestreams": {
@@ -680,6 +681,18 @@
       },
       "news": [
         {
+          "id": "47893861",
+          "title": "Version 4.8 Update and Maintenance Notice",
+          "time": "2026-12-21T06:00:07Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47892678",
+          "title": "\"Traveler from the Film Reel\" Mission Description",
+          "time": "2026-12-21T03:00:04Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47881217",
           "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
           "time": "2026-12-20T04:00:04Z",
@@ -737,18 +750,6 @@
           "id": "47788144",
           "title": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
           "time": "2026-12-14T04:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47767188",
-          "title": "\"Innominate Cosmic Fantasy\" | Trailblazer: Finality",
-          "time": "2026-12-12T06:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47766653",
-          "title": "\"Innominate Cosmic Fantasy\" | Hearthlorn",
-          "time": "2026-12-12T05:00:06Z",
           "kind": "Info"
         }
       ],
@@ -992,6 +993,24 @@
       },
       "news": [
         {
+          "id": "47893246",
+          "title": "\"Operation Maximum Decibels\" Event Details",
+          "time": "2026-12-21T04:30:05Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47893134",
+          "title": "\"Starbound Rendezvous\" Event Details",
+          "time": "2026-12-21T04:15:05Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47893013",
+          "title": "\"'En-Nah' Into Your Lap\" Event Details",
+          "time": "2026-12-21T04:00:04Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47867688",
           "title": "Astra Yao EP - \"The Heartbeat\" | Zenless Zone Zero",
           "time": "2026-12-19T04:00:05Z",
@@ -1044,24 +1063,6 @@
           "title": "Zenless Zone Zero Version 3.4 Character Avatars",
           "time": "2026-12-04T04:30:04Z",
           "kind": "Info"
-        },
-        {
-          "id": "47654971",
-          "title": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part II)",
-          "time": "2026-12-04T04:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47646255",
-          "title": "Version 3.4 Enigma of the Labyrinth Gameplay Update Introduction (Part I)",
-          "time": "2026-12-03T10:30:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47646126",
-          "title": "The outfit, Sunbringer: Moonlit Promenade, is now available!",
-          "time": "2026-12-03T10:15:03Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1108,5 +1109,5 @@
       ]
     }
   },
-  "updated": "2026-12-20T13:26:13Z"
+  "updated": "2026-12-21T09:00:01Z"
 }
