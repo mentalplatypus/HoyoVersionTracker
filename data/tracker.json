@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47895563",
+          "title": "\"The World She Loves\" Version 7.3 Miliastra Wonderland Stage Creation Guide Submission Event",
+          "time": "2026-12-21T10:00:05Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47893012",
           "title": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
           "time": "2026-12-21T04:00:04Z",
@@ -436,12 +442,6 @@
           "id": "47801345",
           "title": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Will Begin on December 16!",
           "time": "2026-12-15T10:00:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47800870",
-          "title": "\"Contest Season\" Season Opening Announcement",
-          "time": "2026-12-15T09:00:04Z",
           "kind": "Info"
         }
       ],
@@ -1109,5 +1109,5 @@
       ]
     }
   },
-  "updated": "2026-12-21T09:00:01Z"
+  "updated": "2026-12-21T19:03:05Z"
 }
