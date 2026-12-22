@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47903316",
+          "title": "Walk the Earth and Map the Stars",
+          "time": "2026-12-22T04:03:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47895563",
           "title": "\"The World She Loves\" Version 7.3 Miliastra Wonderland Stage Creation Guide Submission Event",
           "time": "2026-12-21T10:00:05Z",
@@ -437,12 +443,6 @@
           "title": "Version 7.3 \"The World She Loves\" Update Details",
           "time": "2026-12-15T23:00:06Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47801345",
-          "title": "The \"Miliastra Wonderland Creator Contest: Where Stars Meet\" Event Will Begin on December 16!",
-          "time": "2026-12-15T10:00:03Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -681,6 +681,18 @@
       },
       "news": [
         {
+          "id": "47904098",
+          "title": "Version 4.8 Event Warp: Phase I",
+          "time": "2026-12-22T06:00:08Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47903289",
+          "title": "Planarcadia Reverie",
+          "time": "2026-12-22T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47893861",
           "title": "Version 4.8 Update and Maintenance Notice",
           "time": "2026-12-21T06:00:07Z",
@@ -738,18 +750,6 @@
           "id": "47809826",
           "title": "Character Preview | Ellen",
           "time": "2026-12-16T03:00:11Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47798917",
-          "title": "\"They'll find me, and this... behind me.\"",
-          "time": "2026-12-15T04:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47788144",
-          "title": "Developer Radio | Free Selectable Character Exchanges and Gameplay Update Preview",
-          "time": "2026-12-14T04:00:06Z",
           "kind": "Info"
         }
       ],
@@ -1109,5 +1109,5 @@
       ]
     }
   },
-  "updated": "2026-12-21T19:03:05Z"
+  "updated": "2026-12-22T08:59:10Z"
 }
