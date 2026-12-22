@@ -755,16 +755,6 @@
       ],
       "codes": [
         {
-          "code": "7B4VU9SSYEVT",
-          "rewards": "50 stellar jade and 10k credits",
-          "seen": "2026-12-02T16:13:01Z"
-        },
-        {
-          "code": "AEONAHA",
-          "rewards": "",
-          "seen": "2026-11-11T07:48:41Z"
-        },
-        {
           "code": "4TKSX77Y58QK",
           "rewards": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
           "seen": "2026-10-31T02:03:50Z",
@@ -1109,5 +1099,5 @@
       ]
     }
   },
-  "updated": "2026-12-22T16:52:06Z"
+  "updated": "2026-12-22T22:01:39Z"
 }
