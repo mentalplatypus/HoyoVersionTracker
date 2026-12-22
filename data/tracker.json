@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47905815",
+          "title": "Cares Forgotten Amidst the Board",
+          "time": "2026-12-22T10:03:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47903316",
           "title": "Walk the Earth and Map the Stars",
           "time": "2026-12-22T04:03:05Z",
@@ -437,12 +443,6 @@
           "title": "Version 7.3 - Editor and Miliastra Sandbox Update and Fix Notes",
           "time": "2026-12-16T02:00:04Z",
           "kind": "Info"
-        },
-        {
-          "id": "47807626",
-          "title": "Version 7.3 \"The World She Loves\" Update Details",
-          "time": "2026-12-15T23:00:06Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
@@ -1109,5 +1109,5 @@
       ]
     }
   },
-  "updated": "2026-12-22T08:59:10Z"
+  "updated": "2026-12-22T16:52:06Z"
 }
