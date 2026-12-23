@@ -682,6 +682,24 @@
       },
       "news": [
         {
+          "id": "47915375",
+          "title": "Project Astro-Warp Beta Sign-Up Reminder",
+          "time": "2026-12-23T07:00:03Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47914862",
+          "title": "Discord \"Account Linking Check-In Event\" Reminder",
+          "time": "2026-12-23T06:05:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47913650",
+          "title": "\"Event With Rewards\" Honkai: Star Rail × Zenless Zone Zero Collaboration Strategy Discussion Event",
+          "time": "2026-12-23T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47911800",
           "title": "Version 4.8 \"Traveler from the Film Reel\" Update Details",
           "time": "2026-12-22T23:00:06Z",
@@ -733,24 +751,6 @@
           "id": "47867192",
           "title": "\"Traveler from the Film Reel\" Version 4.8 Preview",
           "time": "2026-12-19T03:00:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47838673",
-          "title": "Keeping Up With Star Rail — Astra Yao: She's Astra, with an Astral Voice | Honkai: Star Rail",
-          "time": "2026-12-17T04:00:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47838044",
-          "title": "Character Preview | Astra Yao",
-          "time": "2026-12-17T03:00:11Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47811354",
-          "title": "Keeping Up With Star Rail — Ellen: Magical Shark Housekeeping | Honkai: Star Rail",
-          "time": "2026-12-16T04:00:06Z",
           "kind": "Info"
         }
       ],
@@ -984,6 +984,18 @@
       },
       "news": [
         {
+          "id": "47913801",
+          "title": "Happy Birthday, Promeia | A Present for Who Else but Me",
+          "time": "2026-12-23T04:15:07Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47913651",
+          "title": "Happy Birthday, Ben | Tallied Up",
+          "time": "2026-12-23T04:00:07Z",
+          "kind": "Info"
+        },
+        {
           "id": "47893246",
           "title": "\"Operation Maximum Decibels\" Event Details",
           "time": "2026-12-21T04:30:05Z",
@@ -1042,18 +1054,6 @@
           "title": "Fairy's Exclusive Intelligence | The One Who Brings the Sun",
           "time": "2026-12-06T04:00:06Z",
           "kind": "Info"
-        },
-        {
-          "id": "47677689",
-          "title": "Sunbringer Highlight - \"In the Name of Sunbringer\" | Zenless Zone Zero",
-          "time": "2026-12-05T04:00:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47655485",
-          "title": "Zenless Zone Zero Version 3.4 Character Avatars",
-          "time": "2026-12-04T04:30:04Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1100,5 +1100,5 @@
       ]
     }
   },
-  "updated": "2026-12-23T02:26:54Z"
+  "updated": "2026-12-23T10:12:15Z"
 }
