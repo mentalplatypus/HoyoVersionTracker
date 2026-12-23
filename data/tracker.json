@@ -756,6 +756,11 @@
       ],
       "codes": [
         {
+          "code": "STARRAILZZZERO",
+          "rewards": "",
+          "seen": "2026-12-23T17:23:48Z"
+        },
+        {
           "code": "4TKSX77Y58QK",
           "rewards": "30 stellar jade, three traveler’s guides, five condensed aether, four lost gold fragments, and 20k credits",
           "seen": "2026-10-31T02:03:50Z",
@@ -1100,5 +1105,5 @@
       ]
     }
   },
-  "updated": "2026-12-23T10:12:15Z"
+  "updated": "2026-12-23T17:23:49Z"
 }
