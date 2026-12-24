@@ -682,6 +682,12 @@
       },
       "news": [
         {
+          "id": "47933869",
+          "title": "Stellar Photography | \"Please accept my invitation to take the stage.\"",
+          "time": "2026-12-24T16:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47929156",
           "title": "[Reward Event] Honkai: Star Rail × Zenless Zone Zero Collaboration Spotlight - Reddit Event!",
           "time": "2026-12-24T08:00:02Z",
@@ -746,15 +752,14 @@
           "title": "\"Traveler from the Film Reel\" Mission Description",
           "time": "2026-12-21T03:00:04Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47881217",
-          "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
-          "time": "2026-12-20T04:00:04Z",
-          "kind": "Info"
         }
       ],
       "codes": [
+        {
+          "code": "5A5VAMGNBAV3",
+          "rewards": "",
+          "seen": "2026-12-24T18:48:52Z"
+        },
         {
           "code": "STARRAILZZZERO",
           "rewards": "",
@@ -1105,5 +1110,5 @@
       ]
     }
   },
-  "updated": "2026-12-24T11:33:58Z"
+  "updated": "2026-12-24T18:48:54Z"
 }
