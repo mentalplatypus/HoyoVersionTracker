@@ -1004,6 +1004,18 @@
       },
       "news": [
         {
+          "id": "47942553",
+          "title": "Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide!",
+          "time": "2026-12-25T11:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47942054",
+          "title": "The Finality of the Day | Video Archive Sharing",
+          "time": "2026-12-25T10:00:08Z",
+          "kind": "Info"
+        },
+        {
           "id": "47938925",
           "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program Announcement",
           "time": "2026-12-25T04:00:06Z",
@@ -1062,18 +1074,6 @@
           "title": "\"Advanced Bounty: Area Patrol\" Event Details",
           "time": "2026-12-11T04:00:05Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47746749",
-          "title": "Wallpaper Sharing | Sunbringer Themed Wallpapers",
-          "time": "2026-12-10T10:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47722952",
-          "title": "Decisive Battle | Unextinguished Flames of the Sun",
-          "time": "2026-12-08T04:00:05Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1120,5 +1120,5 @@
       ]
     }
   },
-  "updated": "2026-12-25T06:10:32Z"
+  "updated": "2026-12-25T13:55:09Z"
 }
