@@ -818,6 +818,11 @@
     "zzz": {
       "versions": [
         {
+          "label": "3.5",
+          "name": "In Our Times",
+          "post": "47938925"
+        },
+        {
           "label": "1.6",
           "name": "Among the Forgotten Ruins",
           "post": "37545678",
@@ -966,6 +971,10 @@
         "3.4": {
           "time": "2026-11-20T10:30:00Z",
           "post": "47459953"
+        },
+        "3.5": {
+          "time": "2026-12-30T11:30:00Z",
+          "post": "47938925"
         }
       },
       "mentions": {
@@ -990,9 +999,16 @@
         "3.1": "2026-07-13T04:00:05Z",
         "3.2": "2026-08-24T04:00:06Z",
         "3.3": "2026-10-05T04:00:03Z",
-        "3.4": "2026-11-16T04:00:06Z"
+        "3.4": "2026-11-16T04:00:06Z",
+        "3.5": "2026-12-25T04:00:06Z"
       },
       "news": [
+        {
+          "id": "47938925",
+          "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program Announcement",
+          "time": "2026-12-25T04:00:06Z",
+          "kind": "Info"
+        },
         {
           "id": "47930226",
           "title": "As the Year Ends | Beyond the Spotlight",
@@ -1058,12 +1074,6 @@
           "title": "Decisive Battle | Unextinguished Flames of the Sun",
           "time": "2026-12-08T04:00:05Z",
           "kind": "Info"
-        },
-        {
-          "id": "47710159",
-          "title": "\"Speak Your Mind Tea Party!\" Event Details",
-          "time": "2026-12-07T04:00:07Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
@@ -1110,5 +1120,5 @@
       ]
     }
   },
-  "updated": "2026-12-24T18:48:54Z"
+  "updated": "2026-12-25T06:10:32Z"
 }
