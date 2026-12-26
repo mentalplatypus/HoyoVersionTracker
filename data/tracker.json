@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47950053",
+          "title": "Looking Ahead: The Journey Continues",
+          "time": "2026-12-26T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47927318",
           "title": "The Secret to Becoming a Better Maid? Never Stop Learning!",
           "time": "2026-12-24T04:00:03Z",
@@ -437,12 +443,6 @@
           "title": "V7.3 Known Issues & Update",
           "time": "2026-12-16T09:05:03Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47811503",
-          "title": "For a New World Never Forsaken by Gods",
-          "time": "2026-12-16T04:05:06Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -682,6 +682,12 @@
       },
       "news": [
         {
+          "id": "47950055",
+          "title": "Trailblaze Memoir | Before Heading to Terra Innominata",
+          "time": "2026-12-26T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47933869",
           "title": "Stellar Photography | \"Please accept my invitation to take the stage.\"",
           "time": "2026-12-24T16:00:06Z",
@@ -745,12 +751,6 @@
           "id": "47893861",
           "title": "Version 4.8 Update and Maintenance Notice",
           "time": "2026-12-21T06:00:07Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47892678",
-          "title": "\"Traveler from the Film Reel\" Mission Description",
-          "time": "2026-12-21T03:00:04Z",
           "kind": "Notice"
         }
       ],
@@ -1004,6 +1004,18 @@
       },
       "news": [
         {
+          "id": "47950272",
+          "title": "Unarchived Agent Footage | Kafka",
+          "time": "2026-12-26T04:30:08Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47950054",
+          "title": "The Ridu Tour: Vlog Edition",
+          "time": "2026-12-26T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47942553",
           "title": "Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide!",
           "time": "2026-12-25T11:00:04Z",
@@ -1062,18 +1074,6 @@
           "title": "Astra Yao EP - \"The Heartbeat\" | Zenless Zone Zero",
           "time": "2026-12-19T04:00:05Z",
           "kind": "Info"
-        },
-        {
-          "id": "47788146",
-          "title": "\"Unbelievable Heart!\" Event Details",
-          "time": "2026-12-14T04:00:06Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47754000",
-          "title": "\"Advanced Bounty: Area Patrol\" Event Details",
-          "time": "2026-12-11T04:00:05Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
@@ -1120,5 +1120,5 @@
       ]
     }
   },
-  "updated": "2026-12-25T13:55:09Z"
+  "updated": "2026-12-26T05:59:17Z"
 }
