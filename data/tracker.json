@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47959592",
+          "title": "Winter Funfair Frolic: Complete Missions to Unlock Exclusive Winter Rewards",
+          "time": "2026-12-27T04:00:03Z",
+          "kind": "Info"
+        },
+        {
           "id": "47950053",
           "title": "Looking Ahead: The Journey Continues",
           "time": "2026-12-26T04:00:05Z",
@@ -437,12 +443,6 @@
           "title": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
           "time": "2026-12-16T10:00:02Z",
           "kind": "Info"
-        },
-        {
-          "id": "47820217",
-          "title": "V7.3 Known Issues & Update",
-          "time": "2026-12-16T09:05:03Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
@@ -1004,6 +1004,18 @@
       },
       "news": [
         {
+          "id": "47959675",
+          "title": "Happy Birthday Lighter | Arms Down, Bottoms Up!",
+          "time": "2026-12-27T04:15:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47959591",
+          "title": "Random Play | Holographic Trial - Kafka",
+          "time": "2026-12-27T04:00:01Z",
+          "kind": "Info"
+        },
+        {
           "id": "47950272",
           "title": "Unarchived Agent Footage | Kafka",
           "time": "2026-12-26T04:30:08Z",
@@ -1062,18 +1074,6 @@
           "title": "\"Starbound Rendezvous\" Event Details",
           "time": "2026-12-21T04:15:05Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47893013",
-          "title": "\"'En-Nah' Into Your Lap\" Event Details",
-          "time": "2026-12-21T04:00:04Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47867688",
-          "title": "Astra Yao EP - \"The Heartbeat\" | Zenless Zone Zero",
-          "time": "2026-12-19T04:00:05Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1120,5 +1120,5 @@
       ]
     }
   },
-  "updated": "2026-12-26T05:59:17Z"
+  "updated": "2026-12-27T08:54:36Z"
 }
