@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "47961980",
+          "title": "\"Winter Funfair Frolic\" Is Coming Soon!",
+          "time": "2026-12-27T10:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47959592",
           "title": "Winter Funfair Frolic: Complete Missions to Unlock Exclusive Winter Rewards",
           "time": "2026-12-27T04:00:03Z",
@@ -436,12 +442,6 @@
           "id": "47832778",
           "title": "Genshin Impact Version 7.3 Discord Quest",
           "time": "2026-12-16T19:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47821413",
-          "title": "Miliastra Wonderland Inspiration Incentive Program Genshin Impact Version 7.3",
-          "time": "2026-12-16T10:00:02Z",
           "kind": "Info"
         }
       ],
@@ -1004,6 +1004,18 @@
       },
       "news": [
         {
+          "id": "47962195",
+          "title": "SEA Year-End Countdown Series Artwork: Malaysia Edition",
+          "time": "2026-12-27T10:30:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47961979",
+          "title": "For Display Only | Kafka",
+          "time": "2026-12-27T10:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47959675",
           "title": "Happy Birthday Lighter | Arms Down, Bottoms Up!",
           "time": "2026-12-27T04:15:04Z",
@@ -1062,21 +1074,14 @@
           "title": "Happy Birthday, Ben | Tallied Up",
           "time": "2026-12-23T04:00:07Z",
           "kind": "Info"
-        },
-        {
-          "id": "47893246",
-          "title": "\"Operation Maximum Decibels\" Event Details",
-          "time": "2026-12-21T04:30:05Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47893134",
-          "title": "\"Starbound Rendezvous\" Event Details",
-          "time": "2026-12-21T04:15:05Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
+        {
+          "code": "SEASUNBRINGER",
+          "rewards": "",
+          "seen": "2026-12-27T16:16:22Z"
+        },
         {
           "code": "RETURN2ZZZ",
           "rewards": "Polychrome ×60, Denny ×6,666",
@@ -1120,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2026-12-27T08:54:36Z"
+  "updated": "2026-12-27T16:16:22Z"
 }
