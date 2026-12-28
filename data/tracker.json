@@ -1004,6 +1004,18 @@
       },
       "news": [
         {
+          "id": "47969531",
+          "title": "Agent Mechanics Intro | Kafka",
+          "time": "2026-12-28T04:30:08Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47969320",
+          "title": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
+          "time": "2026-12-28T04:00:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "47962195",
           "title": "SEA Year-End Countdown Series Artwork: Malaysia Edition",
           "time": "2026-12-27T10:30:06Z",
@@ -1062,18 +1074,6 @@
           "title": "As the Year Ends | Beyond the Spotlight",
           "time": "2026-12-24T10:00:05Z",
           "kind": "Info"
-        },
-        {
-          "id": "47913801",
-          "title": "Happy Birthday, Promeia | A Present for Who Else but Me",
-          "time": "2026-12-23T04:15:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47913651",
-          "title": "Happy Birthday, Ben | Tallied Up",
-          "time": "2026-12-23T04:00:07Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1125,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2026-12-28T01:13:33Z"
+  "updated": "2026-12-28T08:16:15Z"
 }
