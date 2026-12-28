@@ -682,6 +682,12 @@
       },
       "news": [
         {
+          "id": "47972807",
+          "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.8 Strategy Guides Contest Event Is In Full Swing!",
+          "time": "2026-12-28T12:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47950055",
           "title": "Trailblaze Memoir | Before Heading to Terra Innominata",
           "time": "2026-12-26T04:00:06Z",
@@ -746,12 +752,6 @@
           "title": "Planarcadia Reverie",
           "time": "2026-12-22T04:00:05Z",
           "kind": "Info"
-        },
-        {
-          "id": "47893861",
-          "title": "Version 4.8 Update and Maintenance Notice",
-          "time": "2026-12-21T06:00:07Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
@@ -1004,6 +1004,24 @@
       },
       "news": [
         {
+          "id": "47972081",
+          "title": "SEA Year-End Countdown Series Artwork: Vietnam Edition",
+          "time": "2026-12-28T10:30:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47971953",
+          "title": "Wallpaper Share | Robin & Kafka Theme Wallpapers",
+          "time": "2026-12-28T10:15:08Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47971839",
+          "title": "Requiem Araneae W-Engine Showcase Video",
+          "time": "2026-12-28T10:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "47969531",
           "title": "Agent Mechanics Intro | Kafka",
           "time": "2026-12-28T04:30:08Z",
@@ -1056,24 +1074,6 @@
           "title": "Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide!",
           "time": "2026-12-25T11:00:04Z",
           "kind": "Info"
-        },
-        {
-          "id": "47942054",
-          "title": "The Finality of the Day | Video Archive Sharing",
-          "time": "2026-12-25T10:00:08Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47938925",
-          "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program Announcement",
-          "time": "2026-12-25T04:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47930226",
-          "title": "As the Year Ends | Beyond the Spotlight",
-          "time": "2026-12-24T10:00:05Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1125,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2026-12-28T08:16:15Z"
+  "updated": "2026-12-28T19:14:35Z"
 }
