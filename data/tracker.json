@@ -373,6 +373,30 @@
       },
       "news": [
         {
+          "id": "47982213",
+          "title": "Cutscene Animation: \"The False Horned Steed\" | Genshin Impact",
+          "time": "2026-12-29T10:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47979429",
+          "title": "Soon, snow will fall once more...",
+          "time": "2026-12-29T04:05:08Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47979385",
+          "title": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
+          "time": "2026-12-29T04:00:07Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47979384",
+          "title": "Anastasya Animated Music Video - \"And the Snow Falls\" | Genshin Impact",
+          "time": "2026-12-29T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47961980",
           "title": "\"Winter Funfair Frolic\" Is Coming Soon!",
           "time": "2026-12-27T10:00:04Z",
@@ -419,30 +443,6 @@
           "title": "\"The World She Loves\" Version 7.3 Miliastra Wonderland Stage Creation Guide Submission Event",
           "time": "2026-12-21T10:00:05Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47893012",
-          "title": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
-          "time": "2026-12-21T04:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47882741",
-          "title": "\"Winter Nears Its End\" Web Event-Exclusive Wallpapers Now Available",
-          "time": "2026-12-20T07:00:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47881218",
-          "title": "\"This love... all along, it was mine.\" | The Tsaritsa's Recollection",
-          "time": "2026-12-20T04:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47832778",
-          "title": "Genshin Impact Version 7.3 Discord Quest",
-          "time": "2026-12-16T19:00:04Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -682,6 +682,12 @@
       },
       "news": [
         {
+          "id": "47979386",
+          "title": "Pom-Pom Gallery: Phone Wallpapers",
+          "time": "2026-12-29T04:00:07Z",
+          "kind": "Info"
+        },
+        {
           "id": "47972807",
           "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.8 Strategy Guides Contest Event Is In Full Swing!",
           "time": "2026-12-28T12:00:04Z",
@@ -746,12 +752,6 @@
           "title": "Version 4.8 Event Warp: Phase I",
           "time": "2026-12-22T06:00:08Z",
           "kind": "Notice"
-        },
-        {
-          "id": "47903289",
-          "title": "Planarcadia Reverie",
-          "time": "2026-12-22T04:00:05Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1004,6 +1004,18 @@
       },
       "news": [
         {
+          "id": "47982496",
+          "title": "Let's keep chatting here until closing time~",
+          "time": "2026-12-29T10:30:03Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47979509",
+          "title": "Happy Birthday Roxy | Clocking Out",
+          "time": "2026-12-29T04:15:08Z",
+          "kind": "Info"
+        },
+        {
           "id": "47972081",
           "title": "SEA Year-End Countdown Series Artwork: Vietnam Edition",
           "time": "2026-12-28T10:30:06Z",
@@ -1062,18 +1074,6 @@
           "title": "Unarchived Agent Footage | Kafka",
           "time": "2026-12-26T04:30:08Z",
           "kind": "Info"
-        },
-        {
-          "id": "47950054",
-          "title": "The Ridu Tour: Vlog Edition",
-          "time": "2026-12-26T04:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47942553",
-          "title": "Zenless Zone Zero's Official Discord Just Hit One Million Members Worldwide!",
-          "time": "2026-12-25T11:00:04Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1125,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2026-12-28T19:14:35Z"
+  "updated": "2026-12-29T11:07:48Z"
 }
