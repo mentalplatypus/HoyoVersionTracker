@@ -373,6 +373,18 @@
       },
       "news": [
         {
+          "id": "47989464",
+          "title": "Genshin Impact's \"And the Snow Falls\" EP Album is now available",
+          "time": "2026-12-30T05:00:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47989075",
+          "title": "Genshin Impact Special EP - \"And the Snow Falls\" MV",
+          "time": "2026-12-30T04:00:03Z",
+          "kind": "Info"
+        },
+        {
           "id": "47982213",
           "title": "Cutscene Animation: \"The False Horned Steed\" | Genshin Impact",
           "time": "2026-12-29T10:00:04Z",
@@ -431,18 +443,6 @@
           "title": "Cares Forgotten Amidst the Board",
           "time": "2026-12-22T10:03:06Z",
           "kind": "Info"
-        },
-        {
-          "id": "47903316",
-          "title": "Walk the Earth and Map the Stars",
-          "time": "2026-12-22T04:03:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47895563",
-          "title": "\"The World She Loves\" Version 7.3 Miliastra Wonderland Stage Creation Guide Submission Event",
-          "time": "2026-12-21T10:00:05Z",
-          "kind": "Notice"
         }
       ],
       "codes": [
@@ -1004,6 +1004,24 @@
       },
       "news": [
         {
+          "id": "47989280",
+          "title": "\"Snap! Tracking Hot Topics!\" Event Details",
+          "time": "2026-12-30T04:30:04Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47989186",
+          "title": "\"Surprises Are on the Way\" Event Details",
+          "time": "2026-12-30T04:15:04Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "47989076",
+          "title": "V3.4 Limited-Time Channels (Phase II)",
+          "time": "2026-12-30T04:00:04Z",
+          "kind": "Notice"
+        },
+        {
           "id": "47982496",
           "title": "Let's keep chatting here until closing time~",
           "time": "2026-12-29T10:30:03Z",
@@ -1056,24 +1074,6 @@
           "title": "For Display Only | Kafka",
           "time": "2026-12-27T10:00:04Z",
           "kind": "Info"
-        },
-        {
-          "id": "47959675",
-          "title": "Happy Birthday Lighter | Arms Down, Bottoms Up!",
-          "time": "2026-12-27T04:15:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47959591",
-          "title": "Random Play | Holographic Trial - Kafka",
-          "time": "2026-12-27T04:00:01Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47950272",
-          "title": "Unarchived Agent Footage | Kafka",
-          "time": "2026-12-26T04:30:08Z",
-          "kind": "Info"
         }
       ],
       "codes": [
@@ -1125,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2026-12-29T11:07:48Z"
+  "updated": "2026-12-30T07:57:39Z"
 }
