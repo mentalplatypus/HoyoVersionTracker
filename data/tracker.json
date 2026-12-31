@@ -373,6 +373,42 @@
       },
       "news": [
         {
+          "id": "48002343",
+          "title": "Story Teaser: What Cannot Be Remembered | Genshin Impact",
+          "time": "2026-12-31T10:10:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "48002247",
+          "title": "Story Teaser: ...Be Remembered | Genshin Impact",
+          "time": "2026-12-31T10:00:04Z",
+          "kind": "Info"
+        },
+        {
+          "id": "48001694",
+          "title": "Notice Regarding Recent Enforcement Actions Against the Unauthorized Use of Third-Party Tools",
+          "time": "2026-12-31T09:00:03Z",
+          "kind": "Notice"
+        },
+        {
+          "id": "48001275",
+          "title": "\"The World She Loves\" Version 7.3 Events Preview - Phase II",
+          "time": "2026-12-31T08:10:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "48001187",
+          "title": "Version 7.3 Event Wishes Notice - Phase II",
+          "time": "2026-12-31T08:00:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47999349",
+          "title": "\"Genius Invokation TCG\" Heated Battle Mode: Automatic Artistry",
+          "time": "2026-12-31T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "47991615",
           "title": "\"The Wind's Refrain, the Flower's Name\" Event Overview — Participate to Obtain an Event-Exclusive Weapon!",
           "time": "2026-12-30T10:10:07Z",
@@ -406,42 +442,6 @@
           "id": "47979429",
           "title": "Soon, snow will fall once more...",
           "time": "2026-12-29T04:05:08Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47979385",
-          "title": "\"The Wind's Refrain, the Flower's Name\" Event: Take Part to Obtain the Event-Exclusive Weapon \"Blazing Lionfang\" (Claymore)",
-          "time": "2026-12-29T04:00:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47979384",
-          "title": "Anastasya Animated Music Video - \"And the Snow Falls\" | Genshin Impact",
-          "time": "2026-12-29T04:00:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47961980",
-          "title": "\"Winter Funfair Frolic\" Is Coming Soon!",
-          "time": "2026-12-27T10:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47959592",
-          "title": "Winter Funfair Frolic: Complete Missions to Unlock Exclusive Winter Rewards",
-          "time": "2026-12-27T04:00:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47950053",
-          "title": "Looking Ahead: The Journey Continues",
-          "time": "2026-12-26T04:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47927318",
-          "title": "The Secret to Becoming a Better Maid? Never Stop Learning!",
-          "time": "2026-12-24T04:00:03Z",
           "kind": "Info"
         }
       ],
@@ -1004,6 +1004,24 @@
       },
       "news": [
         {
+          "id": "48002525",
+          "title": "This one, this one, and this one—I want them all!",
+          "time": "2026-12-31T10:30:03Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47999546",
+          "title": "Ridu Studio Behind-the-Scenes",
+          "time": "2026-12-31T04:30:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "47999450",
+          "title": "Happy Birthday Severian | Nothing More to Wish For",
+          "time": "2026-12-31T04:15:09Z",
+          "kind": "Info"
+        },
+        {
           "id": "47993426",
           "title": "Zenless Zone Zero Lore PV Character Reveal",
           "time": "2026-12-30T13:15:06Z",
@@ -1055,24 +1073,6 @@
           "id": "47982496",
           "title": "Let's keep chatting here until closing time~",
           "time": "2026-12-29T10:30:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47979509",
-          "title": "Happy Birthday Roxy | Clocking Out",
-          "time": "2026-12-29T04:15:08Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47972081",
-          "title": "SEA Year-End Countdown Series Artwork: Vietnam Edition",
-          "time": "2026-12-28T10:30:06Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47971953",
-          "title": "Wallpaper Share | Robin & Kafka Theme Wallpapers",
-          "time": "2026-12-28T10:15:08Z",
           "kind": "Info"
         }
       ],
@@ -1131,5 +1131,5 @@
       ]
     }
   },
-  "updated": "2026-12-30T16:12:23Z"
+  "updated": "2026-12-31T11:04:43Z"
 }
