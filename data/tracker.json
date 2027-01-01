@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "48012679",
+          "title": "Cutscene Animation: \"The Continuation of Fate\" | Genshin Impact",
+          "time": "2027-01-01T04:00:06Z",
+          "kind": "Info"
+        },
+        {
           "id": "48002343",
           "title": "Story Teaser: What Cannot Be Remembered | Genshin Impact",
           "time": "2026-12-31T10:10:04Z",
@@ -436,12 +442,6 @@
           "id": "47982213",
           "title": "Cutscene Animation: \"The False Horned Steed\" | Genshin Impact",
           "time": "2026-12-29T10:00:04Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47979429",
-          "title": "Soon, snow will fall once more...",
-          "time": "2026-12-29T04:05:08Z",
           "kind": "Info"
         }
       ],
@@ -1004,6 +1004,30 @@
       },
       "news": [
         {
+          "id": "48012930",
+          "title": "Happy Birthday Qingyi | All Dolled Up",
+          "time": "2027-01-01T04:15:07Z",
+          "kind": "Info"
+        },
+        {
+          "id": "48012833",
+          "title": "The Finality of the Day | Version 3.4 Content Preview (Phase II)",
+          "time": "2027-01-01T04:10:07Z",
+          "kind": "Info"
+        },
+        {
+          "id": "48012680",
+          "title": "Fresh Start 丨 Manifesting New Wishes",
+          "time": "2027-01-01T04:00:06Z",
+          "kind": "Info"
+        },
+        {
+          "id": "48012451",
+          "title": "ZZZ Jan 2027 Calendar Wallpaper",
+          "time": "2027-01-01T03:30:05Z",
+          "kind": "Info"
+        },
+        {
           "id": "48002525",
           "title": "This one, this one, and this one—I want them all!",
           "time": "2026-12-31T10:30:03Z",
@@ -1049,30 +1073,6 @@
           "id": "47991755",
           "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program - Countdown: 1 Hour Left!",
           "time": "2026-12-30T10:30:03Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47989280",
-          "title": "\"Snap! Tracking Hot Topics!\" Event Details",
-          "time": "2026-12-30T04:30:04Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47989186",
-          "title": "\"Surprises Are on the Way\" Event Details",
-          "time": "2026-12-30T04:15:04Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47989076",
-          "title": "V3.4 Limited-Time Channels (Phase II)",
-          "time": "2026-12-30T04:00:04Z",
-          "kind": "Notice"
-        },
-        {
-          "id": "47982496",
-          "title": "Let's keep chatting here until closing time~",
-          "time": "2026-12-29T10:30:03Z",
           "kind": "Info"
         }
       ],
@@ -1131,5 +1131,5 @@
       ]
     }
   },
-  "updated": "2026-12-31T18:50:01Z"
+  "updated": "2027-01-01T08:26:53Z"
 }
