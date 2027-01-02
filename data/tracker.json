@@ -373,6 +373,12 @@
       },
       "news": [
         {
+          "id": "48028469",
+          "title": "Cutscene Animation: \"Here Falls a God\" | Genshin Impact",
+          "time": "2027-01-02T10:00:07Z",
+          "kind": "Info"
+        },
+        {
           "id": "48025897",
           "title": "Mortal Bound, Legend Forged — Notes on Varka",
           "time": "2027-01-02T04:10:05Z",
@@ -436,12 +442,6 @@
           "id": "47991615",
           "title": "\"The Wind's Refrain, the Flower's Name\" Event Overview — Participate to Obtain an Event-Exclusive Weapon!",
           "time": "2026-12-30T10:10:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47991534",
-          "title": "Cutscene Animation: \"To a Dawn Unstained\" | Genshin Impact",
-          "time": "2026-12-30T10:00:07Z",
           "kind": "Info"
         }
       ],
@@ -1125,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2027-01-02T06:31:10Z"
+  "updated": "2027-01-02T14:34:46Z"
 }
