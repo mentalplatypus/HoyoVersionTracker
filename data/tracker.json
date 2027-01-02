@@ -373,6 +373,18 @@
       },
       "news": [
         {
+          "id": "48025897",
+          "title": "Mortal Bound, Legend Forged — Notes on Varka",
+          "time": "2027-01-02T04:10:05Z",
+          "kind": "Info"
+        },
+        {
+          "id": "48025823",
+          "title": "Cutscene Animation: \"Matrix of Eternally Transcendent Algorithms\" | Genshin Impact",
+          "time": "2027-01-02T04:00:04Z",
+          "kind": "Info"
+        },
+        {
           "id": "48016650",
           "title": "Cutscene Animation: \"Born of Love\" | Genshin Impact",
           "time": "2027-01-01T10:00:04Z",
@@ -430,18 +442,6 @@
           "id": "47991534",
           "title": "Cutscene Animation: \"To a Dawn Unstained\" | Genshin Impact",
           "time": "2026-12-30T10:00:07Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47989464",
-          "title": "Genshin Impact's \"And the Snow Falls\" EP Album is now available",
-          "time": "2026-12-30T05:00:05Z",
-          "kind": "Info"
-        },
-        {
-          "id": "47989075",
-          "title": "Genshin Impact Special EP - \"And the Snow Falls\" MV",
-          "time": "2026-12-30T04:00:03Z",
           "kind": "Info"
         }
       ],
@@ -1125,5 +1125,5 @@
       ]
     }
   },
-  "updated": "2027-01-01T23:44:51Z"
+  "updated": "2027-01-02T06:31:10Z"
 }
